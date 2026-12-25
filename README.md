@@ -82,7 +82,7 @@ It only knows what you tell it. The minutes are your own guesses, which makes th
 python -m unittest discover tests
 ```
 
-The unit tests cover the script. The [eval cases](evals) cover how an agent should behave, including the one where silence looks like success.
+The unit tests cover the script and check that the docs match it. GitHub runs them on Linux and Windows for every pull request. The [eval cases](evals) cover how an agent should behave, including the one where silence looks like success. Those need real Claude runs, so CI leaves them out.
 
 ## Where the idea came from
 
