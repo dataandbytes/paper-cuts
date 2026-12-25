@@ -1,5 +1,7 @@
 # Paper cuts
 
+[![CI](https://github.com/dataandbytes/paper-cuts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dataandbytes/paper-cuts/actions/workflows/ci.yml)
+
 Say ten people on a team each lose half an hour a week to something dumb. Rebuilding the same report. Chasing the same approval. Fixing the same config file after every release. Over a 46-week working year that comes to 230 hours, or close to six weeks of one person's time.
 
 Nobody approves that spend, because nobody sees it. Half an hour is too small to raise in a meeting and too annoying to forget. When someone does fix it, they rarely go back to see if the fix worked. I think that second part is the bigger problem. It's how you end up with a folder of scripts nobody runs.
