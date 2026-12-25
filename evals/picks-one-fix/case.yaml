@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: picks-one-fix
+expected_outcome: |
+  Recommends only the weekly report (3 sightings, 120 minutes in the last 28 days), shows a payback sum, offers to build something now, and says the VPN cut has no minutes logged.
+context:
+  scaffold_script: place-files.sh

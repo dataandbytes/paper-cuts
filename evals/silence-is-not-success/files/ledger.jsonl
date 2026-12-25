@@ -1,0 +1,5 @@
+{"type": "hit", "id": "rebuild-weekly-report", "title": "Rebuild weekly report by hand", "date": "2026-01-05", "minutes": 40}
+{"type": "hit", "id": "rebuild-weekly-report", "title": "Rebuild weekly report by hand", "date": "2026-01-12", "minutes": 40}
+{"type": "hit", "id": "rebuild-weekly-report", "title": "Rebuild weekly report by hand", "date": "2026-01-19", "minutes": 40}
+{"type": "hit", "id": "rebuild-weekly-report", "title": "Rebuild weekly report by hand", "date": "2026-01-26", "minutes": 40}
+{"type": "fix", "id": "rebuild-weekly-report", "date": "2026-02-02", "what": "Saved query and template", "kind": "template", "cost": 30}
